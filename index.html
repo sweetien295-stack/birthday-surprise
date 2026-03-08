@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Birthday Surprise</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<audio id="bgMusic" loop>
+  <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<div id="page1" class="page">
+<h1>HEY!! 💗</h1>
+<p>I made something for you</p>
+<p>Do you want to see it?</p>
+
+<button onclick="yesClick()">YES</button>
+<button id="noBtn">NO</button>
+</div>
+
+<div id="page2" class="page hidden">
+<h1>That's a good girl 😺</h1>
+<button onclick="nextPage()">Click for Surprise</button>
+</div>
+
+<div id="page3" class="page hidden">
+
+<h1>Happy Birthday Bestie 🎂</h1>
+
+<div class="photos">
+<div class="polaroid"><img src="pic1.jpg"></div>
+<div class="polaroid"><img src="pic2.jpg"></div>
+<div class="polaroid"><img src="pic3.jpg"></div>
+</div>
+
+<p id="typing"></p>
+
+<a href="letter.html">
+<button>Open Your Letter 💌</button>
+</a>
+
+<p id="hugMessage"></p>
+
+<div class="hearts"></div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
